@@ -1,4 +1,4 @@
-````markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00d4aa&height=220&section=header&text=Hi%2C%20I'm%20dannicious&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Future%20Network%20Administrator%20%7C%20Developer&descSize=18&descAlignY=58" alt="Header" width="100%"/>
