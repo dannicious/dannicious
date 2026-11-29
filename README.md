@@ -17,7 +17,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 ```text
 {
@@ -29,10 +29,10 @@
 }
 ```
 
-- 🌱 Currently learning **programming** (C & Java)
-- 🌐 Working towards a career in **network administration**
-- 🎯 Goal: build solid fundamentals in networking, systems, and software
-- 💬 Always open to collaborating, learning, and sharing knowledge
+-  Currently learning **programming** (C & Java)
+-  Working towards a career in **network administration**
+-  Goal: build solid fundamentals in networking, systems, and software
+-  Always open to collaborating, learning, and sharing knowledge
 
 ---
 
@@ -54,7 +54,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -67,31 +67,11 @@
 
 </div>
 
----
 
-## 📈 Contribution Activity
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dannicious&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4aa&line=0e75b6&point=ffffff&area=true" alt="Contribution Graph" width="100%" />
 
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=dannicious&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
-</a>
-
-</div>
-
----
-
-## 🤝 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
@@ -106,7 +86,7 @@
 
 <div align="center">
 
-*"The network is the computer."* ✨
+*"The network is the computer."* 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,100:0e75b6&height=120&section=footer" alt="Footer" width="100%"/>
 
